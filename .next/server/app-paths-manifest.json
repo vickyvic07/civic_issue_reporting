@@ -1,0 +1,7 @@
+{
+  "/page": "app/page.js",
+  "/issues/page": "app/issues/page.js",
+  "/report/page": "app/report/page.js",
+  "/api/issues/route": "app/api/issues/route.js",
+  "/admin/page": "app/admin/page.js"
+}
